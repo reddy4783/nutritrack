@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "nutritrack-dev",
+  "private_key_id": "a07a5380c04762d080de731be2a9568ec2010249",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCqpLNjVNx8q0J7\ng2Qwo1HGUIUkslhLMx//Q4riX1h7Q+6vwQqH2f33Xfvbe+lJz3SmJWwrkFqzais4\neNm4YfWQsl1fIz3YHiHlRbQeKrsI1sB4G+fBNYtjvhLC5TUGmhsevrP4v9y3nXhN\n1untk7wTGmDzRBsxKsMf+ZGJPSiqR/31ZGclc+TGKVP/CqrHWEjfsGM5x5bn5yQx\n/x2ssAdMllF2pc2Ub5Tameu73rra9w4W/+JVKuAgH47QeGG2R17+/UF8ZksTg1Pk\ns7svus5blHw01V4fpMzYrox+fh/u+PhWw6zgfIWTtQHHV0CBV6lelfWXFwzTiAXQ\nSSNK7DNdAgMBAAECggEAFrk6Vt1rmRcYkihj302Nq694SMk5FGvZSchIRoSKMgFQ\nrSCIkvZWqVS0ymcHS2LFYVn1ZshhKP2Chjwi82M+wgcxLjnxV9tiCc0iQwF6CPTJ\nX5UzuO5fl/zX3xKKYPfaPwSyeaBZt4J64pQJGwUufoq841gr7icIId9oNSgq8fXO\niDgk/JaOpLDcow2yEiGg0KTPb8PaZkCDsCX8Nc0bZ73psZTKwl89wMveL0EEmEpM\nfozERtUsqnd3ia4yTfQE7oY6bbNzwnVaZOcGHuLDcGhZqvusFsLTf9CAKjINOdzC\nTpIcsY3OpmL/MN6BoeLN7dv6aHJvr0w7CJz2m359HwKBgQC44y6Ua25L/rX/gkET\nMT5OKvsxtPpnKg1yjMQ2ocLE9uKVnNc3jiYQWlN1H/tkD/ZX2fxUng/wau+NVDS5\nCMHLdwg2RcRSm8fgOPOLja4QEkufjoWJOQMxKvPWg7qEbcB82eObZuxkgSLSgBTo\njgSE/wc99Z1n/8necMf/CFm2qwKBgQDsRvx0gADghuRMkyFG03OyrwctwccazdW5\n0eKzQ+Sux+2MKMdQ4pfLtl9vxodFGIFo9BFot7kAQLHU6dabQNX6efSYbEhaOE86\nwYxNymqU/7yPwZtM26w5Yxg7bqt5Fs7nzDNphRsU7/e3UTjQoKeOIY7+NvbXUDVH\nKSOylV5eFwKBgBjXBPoR2PbC2ObkNCQE+K793VPXUdEseDQMr4v7fbSCyvx43v1q\nzrhhulbBHkBaWKmC8wDXX6LYayjcyFyXzZmte1/3TaIfpeH9JNN6DInCO4DLYCuI\nimI/uBT5C8UhDbx4dbj6QgZaxzfq12RLOFY6AVoUtrozRobpNiWQlKUTAoGBAOdw\nZSuskq9cElabq/XXfDYj0jFU5bXwt5CL8bbNIzy9I4euDgbB3hSyMGupmKjq5yAq\nKr9bb0C7HjZDU27CJJd0TE3di0WscJdKLSepxZrrogVijL/NUbboxTy6HAbBe6x8\nTkPnGO76W7haO//Hzjif0JRcvI+NxpJMzuXIACbDAoGBALWZKp7NjPq+FY5i5zA8\nuCpUNsOgsu9uVcXHaa2Jrtvk2qeL6iSzPhWmlVxeN3LXj5BuS6jZgVYfJNGhq6pl\n99m/h4v+FxQ2bzj2X0p0ToBHSgOn5He5sXFrpYWJeiiDTDsCXE0LpiLGiryPDv0o\nl+/H5vVrH6PfHlJwtxJoJkpv\n-----END PRIVATE KEY-----\n",
+  "client_email": "nutritrack-dev@appspot.gserviceaccount.com",
+  "client_id": "103885866187772843143",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/nutritrack-dev%40appspot.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
